@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Games website</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#hero"><i class="bi bi-controller"></i> GameArena</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#latest-games">OUR GAMES</a></li>
+        <li class="nav-item"><a class="nav-link" href="#what-we-do">What We Do</a></li>
+        <li class="nav-item"><a class="nav-link" href="#team">Our Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3 nav-actions">
+        <a href="#" class="nav-icon"><i class="bi bi-bell"></i> <span class="d-lg-none">Notifications</span></a>
+        <a href="#" class="nav-icon"><i class="bi bi-chat-square"></i> <span class="d-lg-none">Messages</span></a>
+        <a href="#" class="btn btn-lime btn-sm">Sign In</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section id="hero" class="hero d-flex align-items-center">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 text-center text-lg-start">
+        <h1 class="hero-title">THE ULTIMATE <span class="lime">GAMING</span> EXPERIENCE</h1>
+        <p class="hero-text">Join millions of gamers worldwide in the most competitive eSports tournaments. Experience next-level gaming with cutting-edge technology and endless possibilities.</p>
+        <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+          <a href="#latest-games" class="btn btn-lime">Start Gaming Now</a>
+          <a href="#contact" class="btn btn-outline-lime">Watch Tournaments</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-img-box">
+          <img src="images/hero-img.png" alt="gaming setup" class="img-fluid">
+          <div class="players-badge">
+            <div class="badge-icon"><i class="bi bi-trophy"></i></div>
+            <div>
+              <small>Active Players</small>
+              <h5>2.5M+</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="latest-games" class="section">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="tag">OUR GAMES</span>
+      <h2>Our Latest Games</h2>
+    </div>
+
+    <div id="gamesCarousel" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-1.png" alt="Alien Companions">
+                <div class="game-info"><span>ADVENTURE</span><span>MULTIPLAYER</span><h5>Alien Companions</h5></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-2.png" alt="Cyber Run 2099">
+                <div class="game-info"><span>RACING</span><span>SCI-FI</span><h5>Cyber Run 2099</h5></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-3.png" alt="Zelda">
+                <div class="game-info"><span>ACTION</span><span>GEFORCE</span><h5>The Legend of Zelda: Tears of the Kingdom</h5></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-4.png" alt="Aetheria Chronicles">
+                <div class="game-info"><span>RPG</span><span>FANTASY</span><h5>Aetheria Chronicles</h5></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-5.png" alt="Warfront Protocol">
+                <div class="game-info"><span>SHOOTER</span><span>CO-OP</span><h5>Warfront Protocol</h5></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-6.png" alt="Shot Striker">
+                <div class="game-info"><span>FOOTBALL</span><span>FANTASY</span><h5>Shot Striker</h5></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-7.png" alt="Epic Gaming League">
+                <div class="game-info"><span>SPORTS</span><span>LEAGUE</span><h5>Epic Gaming League</h5></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-8.png" alt="Barren alien worlds">
+                <div class="game-info"><span>SPACE</span><span>EXPLORATION</span><h5>Barren alien worlds</h5></div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="game-card">
+                <img src="images/latest-games-9.png" alt="Cloveland Quest">
+                <div class="game-info"><span>ACTION</span><span>FUTURISTIC</span><h5>Cloveland Quest</h5></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-center align-items-center gap-3 mt-5">
+        <button class="arrow-btn" type="button" data-bs-target="#gamesCarousel" data-bs-slide="prev"><i class="bi bi-arrow-left"></i></button>
+        <button class="arrow-btn" type="button" data-bs-target="#gamesCarousel" data-bs-slide="next"><i class="bi bi-arrow-right"></i></button>
+        <a href="#latest-games" class="btn btn-outline-lime">VIEW ALL GAMES</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="what-we-do" class="section pt-0">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="tag">WHAT WE DO</span>
+      <h2>More Than Just Games<br>We Build <span class="lime">Interactive</span> Journeys</h2>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-6 col-lg-3">
+        <div class="service-box"><div class="service-icon"><i class="bi bi-display"></i></div><h5>PC Game Development</h5></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="service-box"><div class="service-icon"><i class="bi bi-phone"></i></div><h5>Mobile Game Development</h5></div>
+      </div>
+      <div class="col-6 col-lg-3 order-lg-0 order-last-none">
+        <div class="service-img"><img src="images/what-we-do-1.png" alt="controllers"></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="service-box"><div class="service-icon"><i class="bi bi-headset-vr"></i></div><h5>AR/VR Solutions</h5></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="service-box"><div class="service-icon"><i class="bi bi-boxes"></i></div><h5>AR/VR Design</h5></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="service-img"><img src="images/what-we-do-2.png" alt="character"></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="service-box"><div class="service-icon"><i class="bi bi-playstation"></i></div><h5>PS4 Game Development</h5></div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="service-box"><div class="service-icon"><i class="bi bi-box"></i></div><h5>3D Modelings</h5></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="logos">
+  <div class="glow-line"></div>
+  <div class="marquee">
+    <div class="marquee-track">
+      <img src="images/logo-1.jpg" alt="logo"><img src="images/logo-2.jpg" alt="logo"><img src="images/logo-3.jpg" alt="logo"><img src="images/logo-4.jpg" alt="logo"><img src="images/logo-5.jpg" alt="logo"><img src="images/logo-6.jpg" alt="logo"><img src="images/logo-7.jpg" alt="logo"><img src="images/logo-8.jpg" alt="logo"><img src="images/logo-9.jpg" alt="logo"><img src="images/logo-10.jpg" alt="logo"><img src="images/logo-11.jpg" alt="logo"><img src="images/logo-12.jpg" alt="logo">
+      <img src="images/logo-1.jpg" alt="logo"><img src="images/logo-2.jpg" alt="logo"><img src="images/logo-3.jpg" alt="logo"><img src="images/logo-4.jpg" alt="logo"><img src="images/logo-5.jpg" alt="logo"><img src="images/logo-6.jpg" alt="logo"><img src="images/logo-7.jpg" alt="logo"><img src="images/logo-8.jpg" alt="logo"><img src="images/logo-9.jpg" alt="logo"><img src="images/logo-10.jpg" alt="logo"><img src="images/logo-11.jpg" alt="logo"><img src="images/logo-12.jpg" alt="logo">
+    </div>
+  </div>
+  <div class="marquee">
+    <div class="marquee-track reverse">
+      <img src="images/logo-1.jpg" alt="logo"><img src="images/logo-2.jpg" alt="logo"><img src="images/logo-3.jpg" alt="logo"><img src="images/logo-4.jpg" alt="logo"><img src="images/logo-5.jpg" alt="logo"><img src="images/logo-6.jpg" alt="logo"><img src="images/logo-7.jpg" alt="logo"><img src="images/logo-8.jpg" alt="logo"><img src="images/logo-9.jpg" alt="logo"><img src="images/logo-10.jpg" alt="logo"><img src="images/logo-11.jpg" alt="logo"><img src="images/logo-12.jpg" alt="logo">
+      <img src="images/logo-1.jpg" alt="logo"><img src="images/logo-2.jpg" alt="logo"><img src="images/logo-3.jpg" alt="logo"><img src="images/logo-4.jpg" alt="logo"><img src="images/logo-5.jpg" alt="logo"><img src="images/logo-6.jpg" alt="logo"><img src="images/logo-7.jpg" alt="logo"><img src="images/logo-8.jpg" alt="logo"><img src="images/logo-9.jpg" alt="logo"><img src="images/logo-10.jpg" alt="logo"><img src="images/logo-11.jpg" alt="logo"><img src="images/logo-12.jpg" alt="logo">
+    </div>
+  </div>
+</section>
+
+<section id="team" class="section">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="tag">OUR TEAM</span>
+      <h2>Our Best Team Members</h2>
+      <p class="sub">Meet the professional gamers and experts behind our success</p>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="member">
+          <img src="images/avatar-1.png" alt="Alex Phantom Chen">
+          <div class="member-info"><h5>Alex "Phantom" Chen</h5><p>Pro Player - VALORANT</p><small>World Champion 2023</small></div>
+          <span class="member-tag">PHANTOM</span>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="member">
+          <img src="images/avatar-2.png" alt="Ali Nova Ahmed">
+          <div class="member-info"><h5>Ali "Nova" Ahmed</h5><p>Pro Player - League of Legends</p><small>MVP 2023 Season</small></div>
+          <span class="member-tag">NOVA</span>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="member">
+          <img src="images/avatar-3.png" alt="Marcus Viper Rodriguez">
+          <div class="member-info"><h5>Marcus "Viper" Rodriguez</h5><p>Head Coach - CS:GO</p><small>5x Major Winner</small></div>
+          <span class="member-tag">VIPER</span>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="member">
+          <img src="images/avatar-4.png" alt="Seif Saga Usama">
+          <div class="member-info"><h5>Seif "Saga" Usama</h5><p>Strategic Analyst</p><small>Data Science Expert</small></div>
+          <span class="member-tag">SAGA</span>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="member">
+          <img src="images/avatar-5.png" alt="Jake Storm Wilson">
+          <div class="member-info"><h5>Jake "Storm" Wilson</h5><p>Pro Player - Apex Legends</p><small>Rising Star 2023</small></div>
+          <span class="member-tag">STORM</span>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="member">
+          <img src="images/avatar-6.png" alt="David Titan Park">
+          <div class="member-info"><h5>David "Titan" Park</h5><p>Team Captain - Dota 2</p><small>The International Winner</small></div>
+          <span class="member-tag">TITAN</span>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="member">
+          <img src="images/avatar-7.png" alt="Khaled Phoenix Ali">
+          <div class="member-info"><h5>Khaled "Phoenix" Ali</h5><p>Content Creator</p><small>2M+ Followers</small></div>
+          <span class="member-tag">PHOENIX</span>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="member">
+          <img src="images/avatar-8.png" alt="Ryan Ghost Miller">
+          <div class="member-info"><h5>Ryan "Ghost" Miller</h5><p>Team Manager</p><small>Operations Lead</small></div>
+          <span class="member-tag">GHOST</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="tag">CONTACT US</span>
+      <h2>Get In Touch</h2>
+      <p class="sub">Have questions or need support? We're here to help!</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="info-card">
+          <div class="info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+          <div><h5>Our Location</h5><p>123 Gaming Street, Esports City, EC 12345</p></div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon"><i class="bi bi-telephone-fill"></i></div>
+          <div><h5>Phone Number</h5><p>+1 (555) 123-4567</p></div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon"><i class="bi bi-envelope-fill"></i></div>
+          <div><h5>Email Address</h5><p>contact@gamearena.com</p></div>
+        </div>
+        <div class="community">
+          <h4>Join Our Community</h4>
+          <p>Connect with us on social media for the latest updates</p>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-btn"><i class="bi bi-discord"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="form-card">
+          <h4>Send us a Message</h4>
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">First Name</label>
+                <input type="text" class="form-control" placeholder="Your first name">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Last Name</label>
+                <input type="text" class="form-control" placeholder="Your last name">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" placeholder="your.email@example.com">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Subject</label>
+                <select class="form-select">
+                  <option>General Inquiry</option>
+                  <option>Tournament Support</option>
+                  <option>Technical Issue</option>
+                  <option>Partnership</option>
+                  <option>Media Request</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="5" placeholder="Tell us how we can help you..."></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="news">
+                  <label class="form-check-label" for="news">Subscribe to our newsletter for gaming updates</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-lime w-100">Send Message <i class="bi bi-send-fill ms-1"></i></button>
+              </div>
+            </div>
+          </form>
+          <div class="row text-center stats">
+            <div class="col-6"><h5>24/7</h5><small>Support Available</small></div>
+            <div class="col-6"><h5>&lt;1hr</h5><small>Average Response</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-6">
+        <a class="footer-brand" href="#hero"><i class="bi bi-controller"></i> GameArena</a>
+        <p class="footer-text">The ultimate destination for competitive gaming, esports tournaments, and gaming community.</p>
+        <div class="d-flex gap-3 footer-social">
+          <a href="https://x.com"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://facebook.com"><i class="bi bi-facebook"></i></a>
+          <a href="https://instagram.com"><i class="bi bi-instagram"></i></a>
+          <a href="https://youtube.com"><i class="bi bi-youtube"></i></a>
+          <a href="https://twitch.tv"><i class="bi bi-twitch"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6">
+        <h6>Games</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#latest-games">VALORANT</a></li>
+          <li><a href="#latest-games">League of Legends</a></li>
+          <li><a href="#latest-games">CS:GO</a></li>
+          <li><a href="#latest-games">Dota 2</a></li>
+          <li><a href="#latest-games">Apex Legends</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-6">
+        <h6>Tournaments</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#hero">Upcoming Events</a></li>
+          <li><a href="#hero">Live Matches</a></li>
+          <li><a href="#hero">Results</a></li>
+          <li><a href="#hero">Rankings</a></li>
+          <li><a href="#hero">Schedule</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-6">
+        <h6>Support</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#contact">Help Center</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#contact">Bug Reports</a></li>
+          <li><a href="#contact">Feature Requests</a></li>
+          <li><a href="#contact">Community Guidelines</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <small>© 2025 GameArena. All rights reserved.</small>
+      <div class="d-flex gap-4">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
